@@ -1,0 +1,15 @@
+{
+  "name": "edvyro-task-03-rest-api",
+  "version": "1.0.0",
+  "description": "Internship Management REST API using Node.js, Express and SQLite",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "express": "^5.1.0"
+  }
+}

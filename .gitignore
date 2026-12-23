@@ -1,0 +1,6 @@
+node_modules/
+internships.db
+internships.db-shm
+internships.db-wal
+.env
+npm-debug.log*
