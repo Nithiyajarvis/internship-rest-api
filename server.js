@@ -1,5 +1,4 @@
 const express = require("express");
-const express = require("express");
 const db = require("./db");
 const { validateInternship } = require("./validation");
 const applicationsRouter = require("./routes/applications");
