@@ -1,11 +1,13 @@
 const express = require("express");
 const db = require("./db");
 const { validateInternship } = require("./validation");
+const applicationsRouter = require("./routes/applications");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.use(express.json({ limit: "1mb" }));
+app.use("/api/applications", applicationsRouter);
 app.use((req, res, next) => {
   res.header(
     "Access-Control-Allow-Origin",
